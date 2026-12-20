@@ -135,6 +135,7 @@ section h2::after{
   border:1px solid var(--border);transition:border-color 0.2s,transform 0.2s;
 }
 .project-card:hover{border-color:var(--accent);transform:translateY(-3px);}
+.project-card.featured{grid-column:1 / -1;}
 .project-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;}
 .project-header h3{font-size:16px;font-weight:700;}
 .project-badge{
@@ -143,6 +144,12 @@ section h2::after{
   white-space:nowrap;margin-left:8px;
 }
 .project-card p{font-size:13px;color:var(--subtext);line-height:1.7;margin-bottom:14px;}
+.project-card .project-subtitle{color:var(--text);font-weight:500;margin-bottom:10px;}
+.project-bullets{
+  list-style:disc;padding-left:18px;margin-bottom:14px;
+  font-size:13px;color:var(--subtext);line-height:1.7;
+}
+.project-bullets li{margin-bottom:4px;}
 .project-tech{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
 .project-tech span{
   font-size:11px;background:var(--bg);border:1px solid var(--border);
@@ -199,7 +206,12 @@ section h2::after{
 /* CONTACT */
 .contact{text-align:center;padding:80px 8%;}
 .contact-sub{color:var(--subtext);font-size:14px;margin-bottom:28px;margin-top:-10px;}
-.social-links{display:flex;justify-content:center;gap:14px;}
+.social-links{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;}
+.social-group{margin-top:24px;}
+.social-group-label{
+  display:block;font-size:12px;font-weight:600;color:var(--subtext);
+  text-transform:uppercase;letter-spacing:0.8px;margin-bottom:12px;
+}
 .social-btn{
   display:inline-flex;width:46px;height:46px;
   justify-content:center;align-items:center;

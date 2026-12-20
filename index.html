@@ -147,6 +147,29 @@
   <h2>Projects</h2>
   <div class="projects-container">
 
+    <div class="project-card featured">
+      <div class="project-header">
+        <h3>LedgerTrend</h3>
+        <span class="project-badge">FinTech</span>
+      </div>
+      <p class="project-subtitle">Local-first bank statement to TallyPrime converter for Indian CAs (free pilot, December 2026)</p>
+      <ul class="project-bullets">
+        <li>Parses bank statement PDFs, CSV and XLSX entirely in the browser, with no uploads.</li>
+        <li>Reconciles every transaction to the paisa using integer arithmetic, and flags mismatches before export.</li>
+        <li>Deterministic voucher IDs, so re-importing a statement updates TallyPrime entries instead of duplicating them (verified in Tally's educational mode).</li>
+        <li>Manifest V3 browser extension with a fixed-action allowlist and a confirm-before-push dialog for sending vouchers to TallyPrime.</li>
+        <li>224 automated tests, a strict content-security policy, and diagnostic reports that contain no statement content.</li>
+        <li>Stack: React, TypeScript, Vite, Tailwind, Cloudflare Workers, pdf.js, Zod. Source code is private.</li>
+      </ul>
+      <div class="project-tech">
+        <span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>Cloudflare Workers</span><span>pdf.js</span><span>Zod</span>
+      </div>
+      <div class="project-links">
+        <a href="https://ledgertrend.com" target="_blank" rel="noopener noreferrer" class="link-btn">Live site</a>
+        <a href="https://youtu.be/27eoOIEbPaQ?si=ATO6qC6uYQH27jtU" target="_blank" rel="noopener noreferrer" class="link-btn outline">Demo video</a>
+      </div>
+    </div>
+
     <div class="project-card">
       <div class="project-header">
         <h3>Productivity PWA</h3>
@@ -275,6 +298,26 @@
     <a href="mailto:chiranjeevk171@gmail.com" class="social-btn" aria-label="Email">
       <i class="fas fa-envelope"></i>
     </a>
+  </div>
+  <div class="social-group">
+    <span class="social-group-label">LedgerTrend</span>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/company/ledgertrend/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LedgerTrend LinkedIn" title="LedgerTrend LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="https://youtube.com/@ledgertrend?si=YD3LAYDtZD3lQpN9" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LedgerTrend YouTube" title="LedgerTrend YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+      <a href="https://github.com/ledgertrend-com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LedgerTrend GitHub" title="LedgerTrend GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://ledgertrend.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LedgerTrend Website" title="LedgerTrend Website">
+        <i class="fas fa-globe"></i>
+      </a>
+      <a href="https://www.instagram.com/ledgertrend?dmpr=MW44dmVibW96NDVjdw==" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LedgerTrend Instagram" title="LedgerTrend Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
   </div>
 </section>
 
