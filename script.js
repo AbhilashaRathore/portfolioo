@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // =========================
   const text = document.querySelector(".typing-text");
   if (text) {
-    const words = ["Full-Stack Developer", "Systems Programmer", "Problem Solver", "AI/ML Enthusiast"];
+    const words = ["Full-Stack Developer", "Systems Programmer", "Problem Solver"];
     let i = 0, j = 0, deleting = false;
     function type() {
       const word = words[i];

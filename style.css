@@ -4,8 +4,8 @@
   --bg:#0F0F0F;
   --text:#ffffff;
   --card:#1A1A1A;
-  --accent:#FF6A00;
-  --accent2:#ff8c3a;
+  --accent:#E84393;
+  --accent2:#C47D91;
   --border:#2A2A2A;
   --subtext:#aaaaaa;
 }
@@ -69,7 +69,7 @@ nav a:hover{color:var(--accent);}
 /* BUTTONS */
 .btn{padding:10px 20px;border-radius:7px;text-decoration:none;font-size:14px;margin:5px;font-weight:600;transition:all 0.2s;}
 .primary{background:var(--accent);color:white;}
-.primary:hover{background:#e55c00;}
+.primary:hover{background:#E84393;}
 .secondary{border:1px solid var(--border);color:var(--text);}
 .secondary:hover{border-color:var(--accent);color:var(--accent);}
 
@@ -161,7 +161,7 @@ section h2::after{
   text-decoration:none;background:var(--accent);color:white;
   font-weight:600;transition:0.2s;
 }
-.link-btn:hover{background:#e55c00;}
+.link-btn:hover{background:#E84393;}
 .link-btn.outline{
   background:transparent;border:1px solid var(--border);color:var(--text);
 }
